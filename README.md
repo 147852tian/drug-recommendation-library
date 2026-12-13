@@ -4,23 +4,23 @@
 papers/
 ├── README.md
 ├── 2024/
-│   ├── AAAI/      AAAI-2024-VITA.pdf
-│   └── CIKM/      CausalMed、NLAMR、ContrastivePrescription
+│   ├── AAAI/      
+│   └── CIKM/      
 ├── 2025/
-│   ├── IJCAI/     ARMR、SSPNet
-│   ├── NeurIPS/   FineGrainedListwise
-│   ├── ICML/      SAFER
-│   ├── CIKM/      MedAlign、TCMFormula
-│   └── BIBM/      CafeMed、RxSafeBench
+│   ├── IJCAI/     
+│   ├── NeurIPS/   
+│   ├── ICML/      
+│   ├── CIKM/      
+│   └── BIBM/      
 ├── 2026/
-│   ├── NeurIPS/   SeverityControlled、EpilepsyCare
-│   ├── KDD/       EHRBench、OODGraphLLM
-│   ├── EMNLP/     SafeRxAgent、DualRoleDeliberation、PACERAG
-│   ├── RecSys/    RareMedRec
-│   ├── ICDM/      BiGSyn
-│   └── BIBM/      HEM-Med
+│   ├── NeurIPS/   
+│   ├── KDD/       
+│   ├── EMNLP/     
+│   ├── RecSys/   
+│   ├── ICDM/      
+│   └── BIBM/     
 └── 2027/
-    └── AAAI/      CIDER
+    └── AAAI/      
 ```
 
 测试测试
